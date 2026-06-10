@@ -277,4 +277,41 @@ font-size:11px;
     color: #ff0088;
     transition: 1.5s;
 }
+/* section-seven */
+.mage9{
+    left: 50px;
+    align-content: center;
+    width: 150px;
+    border-radius: 12px;
+    position: relative;
+    gap: 20px;
+    justify-content: space-around;
+}
+
+
+
+
+
+
+    .swiper2 {
+      width: 100px;
+      height: 150px;
+      
+    }
+
+    .swiper-slide2 {
+      text-align: center;
+      font-size: 18px;
+      background: #444;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .swiper-slide2 img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
 
